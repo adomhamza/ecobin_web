@@ -91,7 +91,7 @@ export default function Contact() {
             <ul className="mt-auto space-y-6 pt-16">
               <li>
                 <a href="tel:+233208420372" className="flex items-center gap-4 text-slate-800">
-                  <span className="grid size-12 place-items-center rounded-full bg-brand text-white">
+                  <span className="grid size-12 shrink-0 aspect-square place-items-center rounded-full bg-brand text-white">
                     <LuPhone className="size-5" aria-hidden="true" />
                   </span>
                   +233 20 842 0372
@@ -104,7 +104,7 @@ export default function Contact() {
                   rel="noreferrer"
                   className="flex items-center gap-4 text-slate-800"
                 >
-                  <span className="grid size-12 place-items-center rounded-full bg-brand text-white">
+                  <span className="grid size-12 shrink-0 aspect-square place-items-center rounded-full bg-brand text-white">
                     <LuMapPin className="size-5" aria-hidden="true" />
                   </span>
                   159 Green Avenue Street, Aplaku, Accra - Ghana
