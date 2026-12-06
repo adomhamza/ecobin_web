@@ -1,10 +1,10 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { LuCheck } from 'react-icons/lu'
 import { Eyebrow } from './Features.jsx'
 
 const solutions = [
   {
-    image: '/our-1.svg',
+    image: '/our-1.webp',
     imageAlt: 'Hands holding a phone open to the EcoBin waste digital guide',
     title: 'Waste Education & Digital Guide',
     tagline: 'Know your waste. Make better choices.',
@@ -25,7 +25,7 @@ const solutions = [
     ],
   },
   {
-    image: '/our-2.svg',
+    image: '/our-2.webp',
     imageAlt: 'Hands holding a phone open to scheduled and past pickups',
     title: 'Smart Pickup Scheduling',
     tagline: 'Waste collection when you need it.',
@@ -42,7 +42,7 @@ const solutions = [
     ],
   },
   {
-    image: '/our-3.svg',
+    image: '/our-3.webp',
     imageAlt: 'Phone showing a smart bin fill level and pickup chart',
     title: 'Smart Bin Monitoring',
     tagline: 'Know when your bin needs attention.',
@@ -63,7 +63,7 @@ const solutions = [
     ],
   },
   {
-    image: '/our-4.svg',
+    image: '/our-4.webp',
     imageAlt: 'Phone scanning a plastic bottle with the EcoBin app',
     title: 'AI-Powered Waste Scanner',
     tagline: 'Not sure where it belongs? Just scan it.',
@@ -90,6 +90,13 @@ export default function Solutions() {
   const slide = solutions[index]
   const progress = ((index + 1) / solutions.length) * 100
 
+  useEffect(() => {
+    solutions.forEach((item) => {
+      const img = new Image()
+      img.src = item.image
+    })
+  }, [])
+
   const goPrev = () => setIndex((current) => (current === 0 ? solutions.length - 1 : current - 1))
   const goNext = () => setIndex((current) => (current === solutions.length - 1 ? 0 : current + 1))
 
@@ -110,13 +117,13 @@ export default function Solutions() {
         <div className="mt-12 overflow-hidden rounded-xl border border-[#e8eaee] bg-[#f7f8fa] lg:mt-16">
           <div className="grid items-center gap-8 p-5 sm:p-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:p-10">
             <img
-              key={slide.image}
               src={slide.image}
               width="541"
               height="470"
               alt={slide.imageAlt}
               className="h-auto w-full rounded-xl object-contain"
-              loading="lazy"
+              loading={index === 0 ? 'eager' : 'lazy'}
+              fetchPriority={index === 0 ? 'high' : 'low'}
               decoding="async"
             />
             <div>
