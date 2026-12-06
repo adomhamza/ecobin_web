@@ -63,7 +63,7 @@ export default function MissionVision() {
       </section>
 
       <section id="values" className="scroll-mt-24 bg-[#f5f6f8]">
-        <div className="mx-auto grid w-full max-w-[1200px] items-center gap-10 px-5 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:py-[60px]">
+        <div className="mx-auto grid w-full max-w-[1200px] items-stretch gap-10 px-5 py-16 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:py-[60px]">
           <div className="motion-from-left space-y-8">
             <div>
               <h2 className="text-[40px] font-medium tracking-tight text-ink">
@@ -89,15 +89,17 @@ export default function MissionVision() {
               </p>
             </div>
           </div>
-          <img
-            src="/value-approach.webp"
-            width="1200"
-            height="800"
-            alt="EcoBin team collaborating around a conference table"
-            className="motion-from-right w-full rounded-2xl"
-            loading="lazy"
-            decoding="async"
-          />
+          <div className="motion-from-right relative aspect-[3/2] overflow-hidden rounded-2xl lg:aspect-auto lg:h-full lg:min-h-full">
+            <img
+              src="/value-approach.webp"
+              width="1200"
+              height="800"
+              alt="EcoBin team collaborating around a conference table"
+              className="absolute inset-0 size-full object-cover"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
         </div>
       </section>
     </>

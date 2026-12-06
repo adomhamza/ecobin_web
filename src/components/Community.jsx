@@ -68,7 +68,7 @@ export default function Community() {
               <span className="flex size-14 items-center justify-center rounded-lg bg-brand text-white">
                 <Icon className="size-6" aria-hidden="true" />
               </span>
-              <h3 className="mt-5 text-lg font-semibold tracking-tight text-ink">{title}</h3>
+              <h3 className="mt-5 text-lg font-medium tracking-tight text-ink">{title}</h3>
               <p className="mt-3 text-[14px] leading-relaxed text-ink">{body}</p>
             </article>
           ))}

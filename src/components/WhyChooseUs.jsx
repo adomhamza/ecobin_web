@@ -39,7 +39,7 @@ export default function WhyChooseUs() {
                   {index + 1}
                 </span>
                 <div>
-                  <h3 className="text-lg font-semibold tracking-tight text-ink">{item.title}</h3>
+                  <h3 className="text-lg font-medium tracking-tight text-ink">{item.title}</h3>
                   <p className="mt-1 text-[14px] leading-relaxed text-ink">{item.body}</p>
                 </div>
               </li>

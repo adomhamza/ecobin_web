@@ -13,9 +13,9 @@ export default function About() {
         />
 
         <div className="motion-from-right">
-          <p className="section-reveal text-sm font-bold tracking-[0.08em] text-brand uppercase">
+          <h2 className="section-reveal text-[40px] leading-[1.1] font-medium tracking-tight text-brand">
             About EcoBin
-          </p>
+          </h2>
           <div className="section-reveal mt-5 space-y-4 text-base leading-relaxed text-slate-700 sm:text-lg">
             <p>
               EcoBin is a smart waste management initiative designed to modernize household waste

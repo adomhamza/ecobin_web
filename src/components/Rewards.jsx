@@ -5,7 +5,7 @@ export default function Rewards() {
     <section id="rewards" className="scroll-mt-24">
       <div className="motion-card relative flex min-h-[420px] w-full items-center justify-center overflow-hidden px-6 py-16 text-center sm:min-h-[480px] sm:px-10 lg:min-h-[520px] lg:px-16 lg:py-24">
         <img
-          src="/under-solu.webp"
+          src="/under-solu.png"
           alt=""
           className="absolute inset-0 size-full object-cover"
           loading="lazy"
