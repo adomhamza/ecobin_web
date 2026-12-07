@@ -4,7 +4,7 @@ import { Eyebrow } from './Features.jsx'
 
 const solutions = [
   {
-    image: '/our-1.webp',
+    image: '/waste_edu.webp',
     imageAlt: 'Hands holding a phone open to the EcoBin waste digital guide',
     title: 'Waste Education & Digital Guide',
     tagline: 'Know your waste. Make better choices.',
@@ -25,8 +25,8 @@ const solutions = [
     ],
   },
   {
-    image: '/our-2.webp',
-    imageAlt: 'Hands holding a phone open to scheduled and past pickups',
+    image: '/pick_up.webp',
+    imageAlt: 'Hands holding a phone open to EcoBin pickup schedules',
     title: 'Smart Pickup Scheduling',
     tagline: 'Waste collection when you need it.',
     body: 'Whether you need a household waste pickup or manage waste collection across multiple locations, EcoBin makes collection management more convenient and efficient. Request collections when needed, monitor participating bins and use collection data to make better operational decisions.',
@@ -42,7 +42,7 @@ const solutions = [
     ],
   },
   {
-    image: '/our-3.webp',
+    image: '/monitor.webp',
     imageAlt: 'Phone showing a smart bin fill level and pickup chart',
     title: 'Smart Bin Monitoring',
     tagline: 'Know when your bin needs attention.',
@@ -63,7 +63,7 @@ const solutions = [
     ],
   },
   {
-    image: '/our-4.webp',
+    image: '/scanner.webp',
     imageAlt: 'Phone scanning a plastic bottle with the EcoBin app',
     title: 'AI-Powered Waste Scanner',
     tagline: 'Not sure where it belongs? Just scan it.',
